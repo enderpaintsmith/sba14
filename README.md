@@ -1,1 +1,21 @@
 # sba14
+
+- [npm init](https://docs.npmjs.com/cli/commands/npm-init)
+- [Node.js ES Modules](https://nodejs.org/api/esm.html)
+- [Express Middleware](https://expressjs.com/en/guide/using-middleware.html)
+- [Express JSON Middleware](https://expressjs.com/en/5x/api.html#express.json)
+- [Mongoose Connections](https://mongoosejs.com/docs/connections.html)
+- [dotenv](https://www.npmjs.com/package/dotenv)
+- [Git Ignore](https://git-scm.com/docs/gitignore)
+- [bcrypt](https://www.npmjs.com/package/bcrypt)
+- [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken)
+- [Passport](https://www.passportjs.org/)
+- [Passport GitHub Strategy](https://www.passportjs.org/packages/passport-github2/)
+- [OpenSSL Random Values](https://docs.openssl.org/3.0/man1/openssl-rand/)
+
+- [Mongoose Schemas](https://mongoosejs.com/docs/guide.html)
+- [Mongoose SchemaTypes](https://mongoosejs.com/docs/schematypes.html)
+- [Mongoose Validation](https://mongoosejs.com/docs/validation.html)
+- [Mongoose Models](https://mongoosejs.com/docs/models.html)
+- [Mongoose References and Population](https://mongoosejs.com/docs/populate.html)
+- [MongoDB Data Modeling](https://www.mongodb.com/docs/manual/data-modeling/)
