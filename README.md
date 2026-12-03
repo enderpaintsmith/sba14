@@ -19,3 +19,12 @@
 - [Mongoose Models](https://mongoosejs.com/docs/models.html)
 - [Mongoose References and Population](https://mongoosejs.com/docs/populate.html)
 - [MongoDB Data Modeling](https://www.mongodb.com/docs/manual/data-modeling/)
+
+
+- [bcrypt Documentation](https://www.npmjs.com/package/bcrypt)
+- [Mongoose Model API](https://mongoosejs.com/docs/api/model.html)
+- [Express Routing](https://expressjs.com/en/guide/routing.html)
+- [Express Router](https://expressjs.com/en/5x/api.html#router)
+- [Node.js Buffer.byteLength()](https://nodejs.org/api/buffer.html#static-method-bufferbytelengthstring-encoding)
+- [MDN HTTP Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)
+- [MDN 409 Conflict](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/409)

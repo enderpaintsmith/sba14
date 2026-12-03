@@ -1,22 +1,30 @@
 import express from 'express';
 import dotenv from 'dotenv';
 import connectDB from './config/connection.js';
-
-// Load environment variables
+import userRoutes from './routes/userRoutes.js';
 
 dotenv.config();
 
 const app = express();
 const PORT = process.env.PORT || 3001;
 
-//Middleware to parse incoming JSON request bodies
+// Middleware
 app.use(express.json());
 
-//Connect to MongoDB before starting the server
+// User routes
+app.use('/api/users', userRoutes);
+
+// Database connection
 await connectDB();
 
-//Basic route to verify that API is running
+// Test route
 app.get('/', (req, res) => {
-    console.log (`Server running at http://localhost:${PORT}`);
+    res.json({
+        message: 'Secure Web Portal API is running'
+    });
+});
 
+// Start server
+app.listen(PORT, () => {
+    console.log(`Server running at http://localhost:${PORT}`);
 });
